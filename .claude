@@ -1,0 +1,10 @@
+name: pi-slack-agents
+version: 1.0.0
+description: Multi-agent system with Slack Socket Mode and pi agents
+run:
+  - run: npm install
+    name: Install dependencies
+  - run: npm run build
+    name: Build
+  - run: npm test
+    name: Test

@@ -1,0 +1,1 @@
+export { default as callAgentExtension } from './call-agent.js';
